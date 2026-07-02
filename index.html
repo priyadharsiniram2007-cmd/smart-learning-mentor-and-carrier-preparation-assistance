@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Career Mentor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>Smart Career Mentor</h1>
+      <p>Discover easy courses, get mentor guidance, and prepare your resume with AI-style support.</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="pageAssessment" class="page active">
+      <div class="panel assessment-panel">
+        <h2>Career Assessment</h2>
+        <p>Answer the general questions below to begin your career guidance journey.</p>
+        <form id="assessmentForm">
+          <label>
+            Your current qualification
+            <select id="qualification" required>
+              <option value="High School">High School</option>
+              <option value="Diploma">Diploma</option>
+              <option value="Undergraduate">Undergraduate</option>
+              <option value="Graduate">Graduate</option>
+            </select>
+          </label>
+
+          <label>
+            Your primary interest area
+            <select id="interest" required>
+              <option value="Information Technology">Information Technology</option>
+              <option value="Business">Business</option>
+              <option value="Design">Design</option>
+              <option value="Science">Science</option>
+              <option value="Teaching">Teaching</option>
+            </select>
+          </label>
+
+          <label>
+            Ideal study pace
+            <select id="pace" required>
+              <option value="Fast">Fast</option>
+              <option value="Moderate">Moderate</option>
+              <option value="Slow">Slow</option>
+            </select>
+          </label>
+
+          <label>
+            Preferred learning style
+            <select id="learningStyle" required>
+              <option value="Theory">Theory</option>
+              <option value="Practice">Practice</option>
+              <option value="Projects">Projects</option>
+            </select>
+          </label>
+
+          <label>
+            How much time can you invest per week?
+            <select id="hours" required>
+              <option value="5">5 hours</option>
+              <option value="10">10 hours</option>
+              <option value="15">15 hours</option>
+              <option value="20">20+ hours</option>
+            </select>
+          </label>
+
+          <label>
+            Career goal
+            <select id="careerGoal" required>
+              <option value="Software Developer">Software Developer</option>
+              <option value="Data Analyst">Data Analyst</option>
+              <option value="Graphic Designer">Graphic Designer</option>
+              <option value="Business Manager">Business Manager</option>
+              <option value="Researcher">Researcher</option>
+              <option value="Teacher">Teacher</option>
+            </select>
+          </label>
+
+          <label>
+            Your strongest skill
+            <select id="strongSkill" required>
+              <option value="Communication">Communication</option>
+              <option value="Problem Solving">Problem Solving</option>
+              <option value="Creativity">Creativity</option>
+              <option value="Technical Thinking">Technical Thinking</option>
+              <option value="Leadership">Leadership</option>
+            </select>
+          </label>
+
+          <button type="submit" class="primary-button">Continue to Quiz</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="pageQuiz" class="page page-hidden">
+      <div class="panel quiz-panel">
+        <h2>Quick Career Quiz</h2>
+        <p>Answer the questions and review the correct answers before moving to your final career recommendation.</p>
+        <form id="quizForm">
+          <div class="quiz-question">
+            <p>1. I enjoy learning by:</p>
+            <label><input type="radio" name="q1" value="practice" required /> Practice and projects</label>
+            <label><input type="radio" name="q1" value="theory" /> Reading concepts</label>
+            <label><input type="radio" name="q1" value="discussion" /> Talking with mentors</label>
+          </div>
+          <div class="quiz-question">
+            <p>2. When working on a task, I prefer:</p>
+            <label><input type="radio" name="q2" value="details" required /> Detailed planning</label>
+            <label><input type="radio" name="q2" value="creativity" /> Creative freedom</label>
+            <label><input type="radio" name="q2" value="structure" /> Clear guidance and steps</label>
+          </div>
+          <div class="quiz-question">
+            <p>3. To improve my resume, I should focus on:</p>
+            <label><input type="radio" name="q3" value="projects" required /> Project experience</label>
+            <label><input type="radio" name="q3" value="certificates" /> Certificates or training</label>
+            <label><input type="radio" name="q3" value="skills" /> Soft skills and communication</label>
+          </div>
+          <button type="submit" class="secondary-button">Submit Quiz</button>
+        </form>
+        <div id="quizResult" class="result-block"></div>
+        <button id="quizNextButton" class="primary-button page-hidden">Show Career Recommendations</button>
+      </div>
+    </section>
+
+    <section id="pageResults" class="page page-hidden">
+      <div class="panel results-panel">
+        <h2>Career Recommendation & Mentor Guide</h2>
+        <div id="careerOverview" class="result-block">
+          <p>Your career recommendation will appear here after you complete the quiz.</p>
+        </div>
+        <div id="resultSummary" class="result-block"></div>
+        <div id="courseList" class="result-block"></div>
+        <div id="trainingList" class="result-block"></div>
+        <div id="researchList" class="result-block"></div>
+        <div id="testList" class="result-block"></div>
+        <div id="resumeList" class="result-block"></div>
+      </div>
+      <section class="panel mentor-panel">
+        <h2>Mentor Guidance</h2>
+        <div class="mentor-grid">
+          <div class="mentor-card">
+            <h3>Step 1: Strength Assessment</h3>
+            <p>Choose courses that match your qualification and learning pace, so you start with the easiest fit.</p>
+          </div>
+          <div class="mentor-card">
+            <h3>Step 2: Learn with Books</h3>
+            <p>Follow the recommended books and practice guides to build strong knowledge before moving to advanced courses.</p>
+          </div>
+          <div class="mentor-card">
+            <h3>Step 3: Practice and Test</h3>
+            <p>Create a study plan, take small topic tests, and review the mentor's feedback to improve consistently.</p>
+          </div>
+          <div class="mentor-card">
+            <h3>Step 4: Resume Training</h3>
+            <p>Work on short practical projects and certifications that can be listed clearly on your resume.</p>
+          </div>
+        </div>
+        <div class="mentor-extra">
+          <h3>Career Path Score</h3>
+          <p id="careerPathScore">Complete the assessment and quiz to see your best-fit career path and score.</p>
+        </div>
+      </section>
+      <section class="panel chat-panel">
+        <h2>AI Chat Guide</h2>
+        <div class="chat-window" id="chatWindow">
+          <div class="chat-message bot">Hello! Ask me about courses, resume tips, training, or career steps.</div>
+        </div>
+        <form id="chatForm" class="chat-input">
+          <input type="text" id="chatInput" placeholder="Type your question here..." autocomplete="off" />
+          <button type="submit" id="sendMessage" class="secondary-button">Send</button>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built to help students choose the right career path and improve qualifications with guided learning.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
